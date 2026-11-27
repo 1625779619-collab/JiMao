@@ -1,0 +1,117 @@
+{
+  "version": "1.44",
+  "release_tag": "v1.44",
+  "default_component": "main",
+  "assets": [
+    {
+      "component": "main",
+      "platform": "Windows",
+      "architectures": [
+        "x86",
+        "x64"
+      ],
+      "requirements": {
+        "minimum_os": "Windows 7 SP1",
+        "architecture_selection": "installer"
+      },
+      "asset_name": "JiMao-1.44-Windows.exe",
+      "bytes": 5135409,
+      "sha256": "958202c3dec7bf22879092be0292ea0a527d4a45850cb22bb618e27e379dabff",
+      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-1.44-Windows.exe"
+    },
+    {
+      "component": "wardrobe",
+      "platform": "Windows",
+      "architectures": [
+        "x86",
+        "x64"
+      ],
+      "requirements": {
+        "minimum_os": "Windows 7 SP1",
+        "architecture_selection": "installer"
+      },
+      "asset_name": "JiMao-Wardrobe-1.44-Windows.exe",
+      "bytes": 2793696,
+      "sha256": "0997ce3d8e8b4ca9baa1d7520630caf9d45445e24c6af5fd240d6c04f056b364",
+      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-Wardrobe-1.44-Windows.exe"
+    },
+    {
+      "component": "main",
+      "platform": "macOS",
+      "architectures": [
+        "x86_64",
+        "arm64"
+      ],
+      "requirements": {
+        "minimum_os_by_arch": {
+          "x86_64": "10.15",
+          "arm64": "11.0"
+        }
+      },
+      "asset_name": "JiMao-1.44-macOS.dmg",
+      "bytes": 2889800,
+      "sha256": "274a58297de0c2533717347013ee1c4427a40299676e0071e02f792fa5111514",
+      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-1.44-macOS.dmg"
+    },
+    {
+      "component": "wardrobe",
+      "platform": "macOS",
+      "architectures": [
+        "x86_64",
+        "arm64"
+      ],
+      "requirements": {
+        "minimum_os_by_arch": {
+          "x86_64": "10.15",
+          "arm64": "11.0"
+        }
+      },
+      "asset_name": "JiMao-Wardrobe-1.44-macOS.zip",
+      "bytes": 2037194,
+      "sha256": "9404aaa3759c1aa9764afcd1d338c1c1024673ec118f963c0ed217323a03b66e",
+      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-Wardrobe-1.44-macOS.zip"
+    },
+    {
+      "component": "main",
+      "platform": "Linux-X11",
+      "architectures": [
+        "x86_64",
+        "aarch64"
+      ],
+      "requirements": {
+        "desktop_session": "X11",
+        "runtime": [
+          "Python 3",
+          "OpenSSL 1.1 or 3",
+          "Qt 5",
+          "X11"
+        ]
+      },
+      "asset_name": "JiMao-1.44-Linux-X11.run",
+      "bytes": 2133427,
+      "sha256": "a01cb853cd46f2308591ac7ca5a023ddadeda1d1a80e635b99bcbb90d33a5ab8",
+      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-1.44-Linux-X11.run"
+    },
+    {
+      "component": "wardrobe",
+      "platform": "Linux-X11",
+      "architectures": [
+        "x86_64",
+        "aarch64"
+      ],
+      "requirements": {
+        "desktop_session": "X11",
+        "runtime": [
+          "Python 3",
+          "OpenSSL 1.1 or 3",
+          "Qt 5",
+          "X11"
+        ]
+      },
+      "asset_name": "JiMao-Wardrobe-1.44-Linux-X11.run",
+      "bytes": 1030155,
+      "sha256": "7b8810f29567dfdd238a463f46544576e69e81ac47d5b708ce3611b26a623398",
+      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-Wardrobe-1.44-Linux-X11.run"
+    }
+  ]
+}
