@@ -1,6 +1,6 @@
 {
-  "version": "1.44",
-  "release_tag": "v1.44",
+  "version": "1.46",
+  "release_tag": "v1.46",
   "default_component": "main",
   "assets": [
     {
@@ -14,10 +14,10 @@
         "minimum_os": "Windows 7 SP1",
         "architecture_selection": "installer"
       },
-      "asset_name": "JiMao-1.44-Windows.exe",
-      "bytes": 5135409,
-      "sha256": "958202c3dec7bf22879092be0292ea0a527d4a45850cb22bb618e27e379dabff",
-      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-1.44-Windows.exe"
+      "asset_name": "JiMao-1.46-Windows.exe",
+      "bytes": 5421252,
+      "sha256": "6a54614e48c463c32bada9d6df8087aef4ad9e4c5bfff105e66b0265655a87de",
+      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.46/JiMao-1.46-Windows.exe"
     },
     {
       "component": "wardrobe",
@@ -30,10 +30,10 @@
         "minimum_os": "Windows 7 SP1",
         "architecture_selection": "installer"
       },
-      "asset_name": "JiMao-Wardrobe-1.44-Windows.exe",
-      "bytes": 2793696,
-      "sha256": "0997ce3d8e8b4ca9baa1d7520630caf9d45445e24c6af5fd240d6c04f056b364",
-      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-Wardrobe-1.44-Windows.exe"
+      "asset_name": "JiMao-Wardrobe-1.46-Windows.exe",
+      "bytes": 3008156,
+      "sha256": "7685ef857de2a6db9dff483c9bb0aa22118364400aae162d9872e4bec79ee226",
+      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.46/JiMao-Wardrobe-1.46-Windows.exe"
     },
     {
       "component": "main",
@@ -48,10 +48,10 @@
           "arm64": "11.0"
         }
       },
-      "asset_name": "JiMao-1.44-macOS.dmg",
-      "bytes": 2889800,
-      "sha256": "274a58297de0c2533717347013ee1c4427a40299676e0071e02f792fa5111514",
-      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-1.44-macOS.dmg"
+      "asset_name": "JiMao-1.46-macOS.dmg",
+      "bytes": 3105867,
+      "sha256": "728ab8e788f1253aabd2281c271ab810686a93189b6eb72d2d5e7b825d823b26",
+      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.46/JiMao-1.46-macOS.dmg"
     },
     {
       "component": "wardrobe",
@@ -66,10 +66,10 @@
           "arm64": "11.0"
         }
       },
-      "asset_name": "JiMao-Wardrobe-1.44-macOS.zip",
-      "bytes": 2037194,
-      "sha256": "9404aaa3759c1aa9764afcd1d338c1c1024673ec118f963c0ed217323a03b66e",
-      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-Wardrobe-1.44-macOS.zip"
+      "asset_name": "JiMao-Wardrobe-1.46-macOS.dmg",
+      "bytes": 2614933,
+      "sha256": "35ff0cd74c7c36b78ef5603efc5bd037a8aaf4737e2a283318f404aa807f8b4e",
+      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.46/JiMao-Wardrobe-1.46-macOS.dmg"
     },
     {
       "component": "main",
@@ -87,10 +87,10 @@
           "X11"
         ]
       },
-      "asset_name": "JiMao-1.44-Linux-X11.run",
-      "bytes": 2133427,
-      "sha256": "a01cb853cd46f2308591ac7ca5a023ddadeda1d1a80e635b99bcbb90d33a5ab8",
-      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-1.44-Linux-X11.run"
+      "asset_name": "JiMao-1.46-Linux-X11.run",
+      "bytes": 2703692,
+      "sha256": "fb16b8e24c0300dc683b3d0dfddc8128ccd9ac1f214eacc62b3905031fc96fb7",
+      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.46/JiMao-1.46-Linux-X11.run"
     },
     {
       "component": "wardrobe",
@@ -108,10 +108,10 @@
           "X11"
         ]
       },
-      "asset_name": "JiMao-Wardrobe-1.44-Linux-X11.run",
-      "bytes": 1030155,
-      "sha256": "7b8810f29567dfdd238a463f46544576e69e81ac47d5b708ce3611b26a623398",
-      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-Wardrobe-1.44-Linux-X11.run"
+      "asset_name": "JiMao-Wardrobe-1.46-Linux-X11.run",
+      "bytes": 1540675,
+      "sha256": "2882c8b82abb7ba6591d785c95d96a9e647332fa945d400ee54eb0a6ec9ff47a",
+      "download_url": "https://github.com/1625779619-collab/JiMao/releases/download/v1.46/JiMao-Wardrobe-1.46-Linux-X11.run"
     }
   ]
 }

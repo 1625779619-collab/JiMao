@@ -1,22 +1,22 @@
 # JiMao#抖音玩儿墙
 
-急猫是一只桌面猫。打字或点击鼠标时，它会跟着拍键。1.44 正式版提供 Windows、macOS 和 Linux X11 安装包。
+急猫是一只桌面猫。打字或点击鼠标时，它会跟着拍键。1.46 正式版提供 Windows、macOS 和 Linux X11 安装包。
 
-## 下载急猫 1.44
+## 下载急猫 1.46
 
 选择你的系统即可下载。只想使用桌面猫时，选「急猫主程序」。已安装急猫，想单独添加或更新换装功能时，选「急猫换装」。如果主程序安装器已经提供换装选项，可在安装时勾选，省去第二次下载。
 
 | 系统 | 适用电脑 | 急猫主程序 | 急猫换装（可选） |
 | --- | --- | --- | --- |
-| Windows | x86 或 x64，安装器最低要求 Windows 7 SP1 | [下载安装程序](https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-1.44-Windows.exe) | [下载换装工具](https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-Wardrobe-1.44-Windows.exe) |
-| macOS | Intel 从 10.15 起，Apple 芯片从 11 起 | [下载磁盘映像](https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-1.44-macOS.dmg) | [下载换装工具](https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-Wardrobe-1.44-macOS.zip) |
-| Linux X11 | AMD64 或 ARM64，使用 X11 图形会话 | [下载安装程序](https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-1.44-Linux-X11.run) | [下载换装工具](https://github.com/1625779619-collab/JiMao/releases/download/v1.44/JiMao-Wardrobe-1.44-Linux-X11.run) |
+| Windows | x86 或 x64，安装器最低要求 Windows 7 SP1 | [下载安装程序](https://github.com/1625779619-collab/JiMao/releases/download/v1.46/JiMao-1.46-Windows.exe) | [下载换装工具](https://github.com/1625779619-collab/JiMao/releases/download/v1.46/JiMao-Wardrobe-1.46-Windows.exe) |
+| macOS | Intel 从 10.15 起，Apple 芯片从 11 起 | [下载磁盘映像](https://github.com/1625779619-collab/JiMao/releases/download/v1.46/JiMao-1.46-macOS.dmg) | [下载换装工具](https://github.com/1625779619-collab/JiMao/releases/download/v1.46/JiMao-Wardrobe-1.46-macOS.dmg) |
+| Linux X11 | AMD64 或 ARM64，使用 X11 图形会话 | [下载安装程序](https://github.com/1625779619-collab/JiMao/releases/download/v1.46/JiMao-1.46-Linux-X11.run) | [下载换装工具](https://github.com/1625779619-collab/JiMao/releases/download/v1.46/JiMao-Wardrobe-1.46-Linux-X11.run) |
 
 ## 安装
 
 - **Windows**　打开下载的主程序 EXE，按提示确认系统授权并输入分享者提供的安装口令。完成后从开始菜单打开「急猫」。
-- **macOS**　打开 DMG，运行里面的「安装急猫」，输入安装口令，选择「应用程序」并完成安装。单独获取的换装 ZIP 可用访达解压，将「急猫换装」拖入「应用程序」。
-- **Linux X11**　在下载目录用当前桌面账号运行 `python3 ./JiMao-1.44-Linux-X11.run --user`，在终端的隐藏输入提示中输入分享口令。安装后从应用菜单打开「急猫」。如需单装换装工具，将命令中的文件名换成表中下载的换装文件名。运行环境需要 Python 3、OpenSSL、Qt 5 和 X11 相关运行库。Wayland 会话请先切换到 X11。
+- **macOS**　打开 DMG，运行里面的「安装急猫」，输入安装口令，选择「应用程序」并完成安装。单独安装换装工具时，打开换装 DMG，将「急猫换装」拖到同一窗口的 Applications（应用程序）文件夹。
+- **Linux X11**　在下载目录用当前桌面账号运行 `python3 ./JiMao-1.46-Linux-X11.run --user`，在安装窗口按提示输入口令。若使用纯终端，可在命令末尾加上 `--terminal`，在隐藏输入提示中粘贴口令。安装后从应用菜单打开「急猫」。如需单装换装工具，将命令中的文件名换成表中下载的换装文件名。运行环境需要 Python 3、OpenSSL、Qt 5 和 X11 相关运行库。Wayland 会话请先切换到 X11。
 
 ## 让 AI 帮你安装
 
